@@ -27,6 +27,7 @@
     </header>
 
     <main id="main-content" class="page-shell">
+      <img class="hero-logo" src="{{ '/assets/knit-logo.jpg' | relative_url }}" alt="KNIT">
       {{ content }}
     </main>
 
@@ -36,5 +37,47 @@
         <a href="mailto:eff.knit@gmail.com">eff.knit@gmail.com</a>
       </div>
     </footer>
+    <script>
+      const problemHeading = document.querySelector("#the-ten-problems");
+      if (problemHeading) {
+        const problemTable = problemHeading.nextElementSibling;
+        if (problemTable) {
+          problemTable.classList.add("problem-table");
+        }
+
+        const cards = document.createElement("div");
+        cards.className = "problem-cards";
+        let node = problemTable ? problemTable.nextElementSibling : problemHeading.nextElementSibling;
+
+        while (node) {
+          if (node.tagName === "H3" && /^Problem \d+:/.test(node.textContent)) {
+            const card = document.createElement("article");
+            card.className = "problem-card";
+            node.before(card);
+            card.append(node);
+
+            while (node.nextElementSibling && node.nextElementSibling.tagName === "P") {
+              card.append(node.nextElementSibling);
+            }
+
+            const number = Number(node.textContent.match(/^Problem (\d+)/)[1]);
+            card.classList.add(`problem-card-${number}`);
+            card.dataset.number = String(number).padStart(2, "0");
+            const nextNode = node.nextElementSibling;
+            cards.append(card);
+            node = nextNode;
+            continue;
+          }
+
+          if (node.tagName === "HR" || node.tagName === "H2") break;
+          node = node.nextElementSibling;
+        }
+
+        if (cards.children.length) {
+          if (problemTable) problemTable.after(cards);
+          else problemHeading.after(cards);
+        }
+      }
+    </script>
   </body>
 </html>

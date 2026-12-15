@@ -129,6 +129,18 @@ a:hover {
   padding: 72px 0 96px;
 }
 
+.hero-logo {
+  width: 82px;
+  height: 82px;
+  margin: 0 0 24px;
+  display: block;
+  object-fit: contain;
+  border: 1px solid #dde7f2;
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 14px 32px rgba(49, 92, 168, 0.12);
+}
+
 .page-shell > h1 {
   max-width: 860px;
   margin: 18px 0 22px;
@@ -238,6 +250,100 @@ a:hover {
 .page-shell > table.problem-table tbody tr:hover {
   background: var(--blue-pale);
 }
+
+.problem-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin: 42px 0 72px;
+}
+
+.problem-card {
+  --card-accent: #315ca8;
+  --card-wash: #edf4ff;
+  position: relative;
+  min-height: 360px;
+  padding: 28px;
+  overflow: hidden;
+  border: 1px solid #dde6ef;
+  border-top: 5px solid var(--card-accent);
+  border-radius: 20px;
+  background:
+    linear-gradient(145deg, var(--card-wash) 0, rgba(255,255,255,0.96) 58%);
+  box-shadow: 0 14px 34px rgba(40, 67, 103, 0.08);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.problem-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 22px 44px rgba(40, 67, 103, 0.13);
+}
+
+.problem-card::after {
+  content: attr(data-number);
+  position: absolute;
+  right: 18px;
+  top: 12px;
+  color: var(--card-accent);
+  font-family: "Manrope", sans-serif;
+  font-size: 4.2rem;
+  font-weight: 800;
+  line-height: 1;
+  opacity: 0.09;
+}
+
+.problem-card h3 {
+  position: relative;
+  z-index: 1;
+  margin: 0 52px 12px 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  border-radius: 0;
+  color: var(--ink);
+  font-size: 1.35rem;
+}
+
+.problem-card h3 + p {
+  margin: 0 0 18px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--card-accent);
+  font-size: 0.98rem;
+  font-weight: 700;
+  line-height: 1.55;
+  font-style: normal;
+}
+
+.problem-card p {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 12px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #536176;
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+.problem-card p strong {
+  color: var(--ink);
+}
+
+.problem-card-1 { --card-accent: #4d7cbe; --card-wash: #edf4ff; }
+.problem-card-2 { --card-accent: #7a63b4; --card-wash: #f3effa; }
+.problem-card-3 { --card-accent: #25856f; --card-wash: #edf8f4; }
+.problem-card-4 { --card-accent: #c26b55; --card-wash: #fff1ec; }
+.problem-card-5 { --card-accent: #487fa5; --card-wash: #edf7fb; }
+.problem-card-6 { --card-accent: #ae7b32; --card-wash: #fff6df; }
+.problem-card-7 { --card-accent: #5d71af; --card-wash: #f0f2fc; }
+.problem-card-8 { --card-accent: #3d8a91; --card-wash: #eaf7f7; }
+.problem-card-9 { --card-accent: #ad5f82; --card-wash: #fbeef4; }
+.problem-card-10 { --card-accent: #62764a; --card-wash: #f1f6ea; }
 
 .page-shell > table.problem-table td:first-child {
   width: 64px;
@@ -444,6 +550,21 @@ a:hover {
     font-size: clamp(2.55rem, 13vw, 4.2rem);
     padding: 38px 24px 34px;
     border-radius: 20px;
+  }
+
+  .hero-logo {
+    width: 68px;
+    height: 68px;
+  }
+
+  .problem-cards {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .problem-card {
+    min-height: 0;
+    padding: 24px 20px;
   }
 
   .page-shell > table.facts-table tr {
