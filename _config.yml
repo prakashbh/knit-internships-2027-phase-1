@@ -1,0 +1,5 @@
+title: Internship 2027
+description: Ten open problems in intelligent systems
+markdown: kramdown
+exclude:
+  - README.md
