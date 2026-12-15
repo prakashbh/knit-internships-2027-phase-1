@@ -100,6 +100,15 @@ a:hover {
   box-shadow: 0 8px 18px rgba(49, 92, 168, 0.18);
 }
 
+.brand-logo {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  border-radius: 9px;
+  background: white;
+  box-shadow: 0 6px 16px rgba(40, 67, 103, 0.10);
+}
+
 .nav-links {
   display: flex;
   gap: 1.5rem;
@@ -122,7 +131,7 @@ a:hover {
 
 .page-shell > h1 {
   max-width: 860px;
-  margin: 0 0 22px;
+  margin: 18px 0 22px;
   color: var(--ink);
   font-family: "Manrope", sans-serif;
   font-size: clamp(3rem, 8vw, 5.8rem);
@@ -130,10 +139,48 @@ a:hover {
   letter-spacing: -0.055em;
 }
 
+.page-shell > h1 {
+  position: relative;
+  padding: 54px 56px 48px;
+  border: 1px solid #dce8f6;
+  border-radius: 28px;
+  background:
+    radial-gradient(circle at 88% 20%, rgba(159, 195, 233, 0.38), transparent 12rem),
+    linear-gradient(135deg, #ffffff 10%, #eff6ff 100%);
+  box-shadow: 0 22px 54px rgba(49, 92, 168, 0.10);
+  overflow: hidden;
+}
+
+.page-shell > h1::after {
+  content: "";
+  position: absolute;
+  right: -70px;
+  bottom: -110px;
+  width: 230px;
+  height: 230px;
+  border: 32px solid rgba(107, 158, 207, 0.10);
+  border-radius: 50%;
+}
+
 .page-shell > h1 + p {
   max-width: 780px;
   color: var(--muted);
   font-size: clamp(1.05rem, 2vw, 1.24rem);
+}
+
+.page-shell > h1 + p::before {
+  content: "Internship 2027";
+  display: table;
+  margin-bottom: 18px;
+  padding: 7px 12px;
+  border: 1px solid #cfdcf0;
+  border-radius: 999px;
+  background: var(--blue-pale);
+  color: var(--blue-dark);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
 .page-shell > p strong {
@@ -156,6 +203,48 @@ a:hover {
   border: 1px solid var(--line);
   border-radius: 18px;
   box-shadow: var(--shadow);
+}
+
+.page-shell > table.facts-table {
+  table-layout: fixed;
+  background:
+    linear-gradient(135deg, rgba(237, 244, 255, 0.72), rgba(237, 248, 245, 0.72)),
+    var(--white);
+}
+
+.page-shell > table.facts-table td {
+  width: 50%;
+  padding: 18px 22px;
+  background: rgba(255, 255, 255, 0.74);
+}
+
+.page-shell > table.facts-table tr {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.page-shell > table.facts-table tbody {
+  display: block;
+}
+
+.page-shell > table.problem-table {
+  border-radius: 22px;
+}
+
+.page-shell > table.problem-table tbody tr {
+  transition: background 160ms ease, transform 160ms ease;
+}
+
+.page-shell > table.problem-table tbody tr:hover {
+  background: var(--blue-pale);
+}
+
+.page-shell > table.problem-table td:first-child {
+  width: 64px;
+  color: var(--blue);
+  font-family: "Manrope", sans-serif;
+  font-weight: 800;
+  text-align: center;
 }
 
 .page-shell > table th,
@@ -353,6 +442,16 @@ a:hover {
 
   .page-shell > h1 {
     font-size: clamp(2.55rem, 13vw, 4.2rem);
+    padding: 38px 24px 34px;
+    border-radius: 20px;
+  }
+
+  .page-shell > table.facts-table tr {
+    grid-template-columns: 1fr;
+  }
+
+  .page-shell > table.facts-table td {
+    width: 100%;
   }
 
   .page-shell > h2 + ul {
