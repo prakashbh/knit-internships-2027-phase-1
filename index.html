@@ -1,222 +1,278 @@
----
-layout: default
-title: Ten Problems, Ten Interns
-description: Internship 2027
----
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore ten open problems in intelligent systems and apply for a five-month guided research internship at Knit Space.">
+    <title>Research internships 2027 | Knit Space</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&amp;family=DM+Sans:wght@400..700&amp;display=swap">
+    <link rel="stylesheet" href="assets/css/style.css">
+  </head>
+  <body id="top">
+    <a class="skip" href="#main-content">Skip to content</a>
+    <header>
+      <div class="container bar">
+        <a href="https://www.knitarena.net/" aria-label="Knit Space home">
+          <img src="assets/knit-infinity.png" width="90" height="41" alt="Knit">
+        </a>
+        <nav aria-label="Internship guide">
+          <a href="#overview">Overview</a>
+          <a href="#guidelines">Guidelines</a>
+          <a href="#the-ten-problems">Problems</a>
+          <a href="#how-to-apply">How to apply</a>
+        </nav>
+        <a class="button" href="https://www.knitarena.net/internships">Apply now <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+    <main id="main-content" class="container">
+      <section class="hero" id="overview">
+        <div>
+          <p class="eyebrow">Research internships 2027</p>
+          <h1>Ten problems.<br>Ten interns.</h1>
+          <p>Choose an open problem in intelligent systems. Spend five months researching it, building a working solution and writing a paper with guidance from the Knit team.</p>
+          <div class="actions">
+            <a class="button" href="#the-ten-problems">Explore the problems <span aria-hidden="true">↓</span></a>
+            <a href="#how-to-apply">How to apply</a>
+          </div>
+        </div>
+        <img src="assets/about-interns.avif" alt="" fetchpriority="high">
+      </section>
 
-<h1>Ten Problems, Ten Interns: Internship 2027</h1>
-<p>We are offering ten open problems on how intelligent systems are designed and built. One person will be selected for each problem and will work on it for five months, with step-by-step guidance along the way.</p>
-<p><strong>Anyone interested can apply.</strong> If you are in your 8th semester, you can also take this as your officially approved 8th semester internship.</p>
-<p><strong>The application deadline has been extended to 30 December 2026.</strong></p>
-<table class=facts-table>
-<thead>
-<tr>
-<th></th>
-<th></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Who can apply</strong></td>
-<td>Anyone interested, including 8th semester students</td>
-</tr>
-<tr>
-<td><strong>Duration</strong></td>
-<td>5 months from your start date</td>
-</tr>
-<tr>
-<td><strong>Start date</strong></td>
-<td>Third or fourth week of January 2027</td>
-</tr>
-<tr>
-<td><strong>Openings</strong></td>
-<td>10 (one person per problem)</td>
-</tr>
-<tr>
-<td><strong>8th semester students</strong></td>
-<td>Can take it as an internship officially approved by the college</td>
-</tr>
-<tr>
-<td><strong>Stipend</strong></td>
-<td>Not guaranteed; possible for exceptional work, at the end</td>
-</tr>
-<tr>
-<td><strong>Apply by</strong></td>
-<td>30 December 2026</td>
-</tr>
-</tbody>
-</table>
-<hr />
-<h2>Why this internship</h2>
-<p>Most people today meet AI only at the surface. They try a tool, write a prompt, connect an API and move on to the next release. That is enough to use AI, but it won't tell you why a system works, where it will fail or how to build a better one.</p>
-<p>This internship is meant to deepen your thinking by taking you to the core of the subject, in three ways:</p>
-<ul>
-<li><strong>The philosophy.</strong> Each problem begins with a question people still disagree on, such as what intelligence is, what is worth remembering, or who should decide. You will learn to take a position and defend it.</li>
-<li><strong>The architecture.</strong> You will look beneath the tools at how these systems are put together, and why they were designed that way.</li>
-<li><strong>The foundations.</strong> You will work through the core ideas by reading about them and building them yourself. Tools will keep changing, and strong foundations will help you make sense of whatever comes next.</li>
-</ul>
-<hr />
-<h2>Guidelines</h2>
-<p>Please read these before you choose a problem.</p>
-<ol>
-<li><strong>Apply only if you want to learn.</strong> This is not an internship where you turn up and collect a certificate. Most of its value is in the five months of work, so apply if that work is what interests you.</li>
-<li><strong>Expect several kinds of work.</strong> Every project involves reading papers, research, design, coding and writing. You will do all of them, whichever problem you choose.</li>
-<li><strong>Choose the problem, not just the title.</strong> Each one starts from a question that has no single correct answer. Pick the question you would be happy to think about for five months.</li>
-<li><strong>You will be guided.</strong> The work is broken into steps, and you will be told what to work on at each stage. The thinking and the building are yours.</li>
-<li><strong>You will finish with something complete.</strong> By the end, you will have built a full bundle around your problem: learning material, code, design, documentation, a working product and a research paper.</li>
-</ol>
-<hr />
-<h2>The ten problems</h2>
-<table class=problem-table>
-<thead>
-<tr>
-<th>No.</th>
-<th>Topic</th>
-<th>The question</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>1</td>
-<td><a href="#problem-1-engineering-intelligence">Engineering Intelligence</a></td>
-<td>What separates intelligence from automation? Can intelligence emerge from a collection of simple rules?</td>
-</tr>
-<tr>
-<td>2</td>
-<td><a href="#problem-2-inside-the-transformer">Inside the Transformer</a></td>
-<td>How does a system decide what deserves attention and what can be ignored?</td>
-</tr>
-<tr>
-<td>3</td>
-<td><a href="#problem-3-the-architecture-of-thinking">The Architecture of Thinking</a></td>
-<td>Should intelligence emerge from one powerful system or a collection of specialized systems working together?</td>
-</tr>
-<tr>
-<td>4</td>
-<td><a href="#problem-4-engineering-recommendations">Engineering Recommendations</a></td>
-<td>Should a system recommend what we already like or help us discover what we might like?</td>
-</tr>
-<tr>
-<td>5</td>
-<td><a href="#problem-5-memory-context-and-knowledge">Memory, Context and Knowledge</a></td>
-<td>What should a system remember, what should it forget, and when should it seek new knowledge?</td>
-</tr>
-<tr>
-<td>6</td>
-<td><a href="#problem-6-software-engineering-in-the-ai-era">Software Engineering in the AI Era</a></td>
-<td>How do we design systems when the behaviour of their individual components is no longer entirely predictable?</td>
-</tr>
-<tr>
-<td>7</td>
-<td><a href="#problem-7-the-architecture-of-ai-agents">The Architecture of AI Agents</a></td>
-<td>When should a system follow instructions, make independent decisions or seek assistance?</td>
-</tr>
-<tr>
-<td>8</td>
-<td><a href="#problem-8-engineering-decisions-under-uncertainty">Engineering Decisions Under Uncertainty</a></td>
-<td>When should a system explore new possibilities, and when should it exploit what it already knows?</td>
-</tr>
-<tr>
-<td>9</td>
-<td><a href="#problem-9-designing-human-ai-collaboration">Designing Human-AI Collaboration</a></td>
-<td>How should intelligence, responsibility and decision-making be distributed between humans and machines?</td>
-</tr>
-<tr>
-<td>10</td>
-<td><a href="#problem-10-architecting-intelligence-at-scale">Architecting Intelligence at Scale</a></td>
-<td>Is a larger and more complex system necessarily more intelligent? When does simplicity become an advantage?</td>
-</tr>
-</tbody>
-</table>
-<h3>Problem 1: Engineering Intelligence</h3>
-<p><em>What separates intelligence from automation? Can intelligence emerge from a collection of simple rules?</em></p>
-<p><strong>The problem.</strong> A thermostat reacts to its surroundings, a chess engine beats grandmasters, and a flock of birds moves as one with no leader. Which of these would you call intelligent, and why? This project looks for a defensible line between a system that carries out rules and one that does something its rules never spelled out.</p>
-<p><strong>What you will explore.</strong> Rule-based and expert systems, cellular automata, swarm behaviour, and the shift from hand-written rules to learned ones. You will build small systems from simple rules and study what appears when those rules interact.</p>
-<p><strong>The thinking you will develop.</strong> Turning a vague word like "intelligence" into something you can define, test and argue about, and recognising when complex behaviour has a simple cause.</p>
-<h3>Problem 2: Inside the Transformer</h3>
-<p><em>How does a system decide what deserves attention and what can be ignored?</em></p>
-<p><strong>The problem.</strong> Read a long sentence and you instinctively know which words matter to each other. A transformer has to calculate this, for every token and at every layer. This project opens up the architecture behind modern language models to see how that calculation works and what it costs.</p>
-<p><strong>What you will explore.</strong> Tokens and embeddings, queries, keys and values, multi-head attention, positional information, and why attention becomes expensive as the input grows. You will build the core pieces yourself and visualise what they attend to.</p>
-<p><strong>The thinking you will develop.</strong> Understanding a system from the inside instead of only calling it through a library, and connecting the mathematics on paper to behaviour you can observe.</p>
-<h3>Problem 3: The Architecture of Thinking</h3>
-<p><em>Should intelligence emerge from one powerful system or a collection of specialized systems working together?</em></p>
-<p><strong>The problem.</strong> You can hand every task to one large model, or divide the work among smaller specialists. The single model is simpler to run. The specialists may be cheaper or more accurate, but someone has to route the work, combine the answers and settle disagreements. This project asks when each design is the better one.</p>
-<p><strong>What you will explore.</strong> Monolithic and modular designs, mixture-of-experts models, ensembles, routing, and multi-agent systems. You will build both kinds of solution for the same task and compare their quality, cost and failures.</p>
-<p><strong>The thinking you will develop.</strong> Breaking a problem into parts, judging whether the split was worth the coordination it created, and defending an architecture with evidence.</p>
-<h3>Problem 4: Engineering Recommendations</h3>
-<p><em>Should a system recommend what we already like or help us discover what we might like?</em></p>
-<p><strong>The problem.</strong> A system that recommends only what you already enjoy is usually safe, and eventually dull. One that keeps surprising you may lose your trust. Every recommender sits somewhere between the two, and its position shapes what people watch, read and buy.</p>
-<p><strong>What you will explore.</strong> Content-based and collaborative filtering, the cold-start problem, feedback loops, and ways to measure diversity and novelty alongside accuracy. You will build a recommender in which the balance between familiar and new can be adjusted and studied.</p>
-<p><strong>The thinking you will develop.</strong> Questioning what a metric really rewards, and seeing how a design choice in the system affects the people who use it.</p>
-<h3>Problem 5: Memory, Context and Knowledge</h3>
-<p><em>What should a system remember, what should it forget, and when should it seek new knowledge?</em></p>
-<p><strong>The problem.</strong> A system that remembers nothing has to start again every time. One that keeps everything becomes slow, costly and cluttered with facts that are no longer true. A useful system must decide what to keep, what to drop, and when its own knowledge is not enough.</p>
-<p><strong>What you will explore.</strong> Context windows, short-term and long-term memory, embeddings and vector search, retrieval-augmented generation, and strategies for summarising, updating and expiring information. You will build an assistant with a memory that you designed.</p>
-<p><strong>The thinking you will develop.</strong> Treating information as something with a cost and a lifespan, and designing systems that can tell when they do not know.</p>
-<h3>Problem 6: Software Engineering in the AI Era</h3>
-<p><em>How do we design systems when the behaviour of their individual components is no longer entirely predictable?</em></p>
-<p><strong>The problem.</strong> Traditional software engineering relies on a simple promise: the same input gives the same output. Put an AI model inside the system and that promise weakens. The answer may vary, or be wrong while sounding confident. The system around it still has to be reliable.</p>
-<p><strong>What you will explore.</strong> Testing and evaluating non-deterministic components, validation and guardrails, fallbacks, monitoring, and which familiar engineering practices still hold. You will build an application around an AI component and make it dependable.</p>
-<p><strong>The thinking you will develop.</strong> Designing for failure from the start, and reasoning about reliability as a matter of probability and not only pass or fail.</p>
-<h3>Problem 7: The Architecture of AI Agents</h3>
-<p><em>When should a system follow instructions, make independent decisions or seek assistance?</em></p>
-<p><strong>The problem.</strong> An agent that asks about everything is no help, and one that never asks can do real damage. Between them lies a design problem: how much freedom should an agent have, and how does it recognise the limits of that freedom?</p>
-<p><strong>What you will explore.</strong> Planning, tool use, the loop of acting and observing, memory, permissions, and how agents recover from mistakes. You will build an agent that completes multi-step tasks and has clear rules for when to act, when to stop and when to ask.</p>
-<p><strong>The thinking you will develop.</strong> Weighing autonomy against risk, and defining boundaries precisely enough for a machine to follow them.</p>
-<h3>Problem 8: Engineering Decisions Under Uncertainty</h3>
-<p><em>When should a system explore new possibilities, and when should it exploit what it already knows?</em></p>
-<p><strong>The problem.</strong> Do you go back to the restaurant you like or try the new one across the road? Returning is safe, but you may never find something better. Systems that choose treatments to test, advertisements to show or moves to play face the same dilemma, often thousands of times over.</p>
-<p><strong>What you will explore.</strong> Multi-armed bandits, strategies such as epsilon-greedy, upper confidence bound and Thompson sampling, regret, and the basics of reinforcement learning. You will simulate uncertain environments and compare how different strategies perform in them.</p>
-<p><strong>The thinking you will develop.</strong> Making sound decisions with incomplete information, and judging a decision by the reasoning behind it and not by its outcome alone.</p>
-<h3>Problem 9: Designing Human-AI Collaboration</h3>
-<p><em>How should intelligence, responsibility and decision-making be distributed between humans and machines?</em></p>
-<p><strong>The problem.</strong> When a person and an AI system decide together, people can trust the machine too much, or ignore it when it is right. And if the decision turns out badly, who is responsible? This project treats the partnership itself as the thing to be designed.</p>
-<p><strong>What you will explore.</strong> Human-in-the-loop systems, over-reliance and under-reliance, explanations, ways of communicating confidence, and accountability. You will design and prototype a tool in which a person and an AI share a task, then study how well the sharing works.</p>
-<p><strong>The thinking you will develop.</strong> Seeing a system from its user's side, and deciding which judgements should stay with a person and why.</p>
-<h3>Problem 10: Architecting Intelligence at Scale</h3>
-<p><em>Is a larger and more complex system necessarily more intelligent? When does simplicity become an advantage?</em></p>
-<p><strong>The problem.</strong> Larger models have often performed better, but size brings cost, delay and energy use, and makes a system harder to understand. For many tasks, a small model or a plain algorithm may be enough. This project looks for the point where adding more stops being worth it.</p>
-<p><strong>What you will explore.</strong> Scaling laws, small models, distillation, quantisation, strong simple baselines, and the cost of running a system at scale. You will compare solutions of different sizes on the same task and map where the gains flatten out.</p>
-<p><strong>The thinking you will develop.</strong> Asking "compared with what?" before accepting complexity, and making engineering choices that weigh quality against cost.</p>
-<hr />
-<h2>How to apply</h2>
-<ol>
-<li>Read the guidelines and all ten problems.</li>
-<li>Choose the problem you want to work on.</li>
-<li>Submit your resume, naming the problem you have chosen, by <strong>30 December 2026</strong>.</li>
-</ol>
-<p><strong><a href="https://www.knitarena.net/internships">Apply here</a></strong></p>
-<p>Questions? Write to <a href="mailto:eff.knit@gmail.com">eff.knit@gmail.com</a>.</p>
-<hr />
-<h2>After you apply</h2>
-<h3>Selection</h3>
-<ul>
-<li>We will go through the resumes received for each problem.</li>
-<li><strong>Only one person will be selected for each problem</strong>, so there are at most ten places.</li>
-<li>Selection will depend on the number of resumes received and the problems applicants choose.</li>
-</ul>
-<h3>Schedule</h3>
-<ul>
-<li>You can start in the third or fourth week of January 2027.</li>
-<li>The internship runs for five months from the day you start.</li>
-<li>The timeline is the same for everyone, whether or not you are taking it as an 8th semester internship.</li>
-</ul>
-<h3>What you will deliver</h3>
-<p>Your work will come together as one bundle on your problem:</p>
-<ul>
-<li><strong>Learning material</strong> that explains the topic to someone new to it</li>
-<li><strong>Code</strong> for what you build</li>
-<li><strong>Design</strong> of the system and the decisions behind it</li>
-<li><strong>Documentation</strong> that lets others understand and use your work</li>
-<li><strong>A product</strong> that works and can be shown</li>
-<li><strong>A research paper</strong> on what you studied and found</li>
-</ul>
-<h3>About the research paper</h3>
-<p>Your paper will be published in our own research report. It will not be submitted to an outside journal or conference, and this is not a paid publication.</p>
-<h3>Stipend</h3>
-<p><strong>A stipend is not guaranteed, so please do not apply expecting one.</strong> Interns whose work is exceptionally good may receive a small stipend at the end of the internship. The number depends entirely on the quality of the work: it may be one or two interns, it may be five, or it may be none.</p>
-<h3>Placement</h3>
-<p>Strong work may go further than the internship, for example into a short course or a new idea worth pursuing. In such cases it could lead to a placement opportunity. This is a possibility and not a promise.</p>
-<hr />
-<p>If one of these questions has stayed with you while reading this page, that is probably the one to apply for.</p>
-<p><strong><a href="https://www.knitarena.net/internships">Apply here</a></strong> by 30 December 2026.</p>
+      <dl class="facts">
+        <div><dt>Extended deadline</dt><dd><time datetime="2026-12-30">30 December 2026</time></dd></div>
+        <div><dt>Start date</dt><dd>3rd or 4th week of January 2027</dd></div>
+        <div><dt>Duration</dt><dd>5 months</dd></div>
+        <div><dt>Openings</dt><dd>1 intern per problem</dd></div>
+      </dl>
+
+      <section class="columns">
+        <div>
+          <h2>Who can apply</h2>
+          <p>Anyone interested in intelligent systems can apply. You’ll read papers, design experiments, write code and explain your findings.</p>
+        </div>
+        <div>
+          <h2>College credit</h2>
+          <p>If you’re in your 8th semester, you can use this programme as your officially approved college internship.</p>
+        </div>
+        <div>
+          <h2>Stipend</h2>
+          <p>A stipend is not guaranteed. Interns who do exceptional work may receive a small stipend at the end of the programme.</p>
+        </div>
+      </section>
+
+      <section class="split" id="why-this-internship">
+      <h2>Why this internship</h2>
+      <div>
+      <p>Most people today meet AI only at the surface. They try a tool, write a prompt, connect an API and move on to the next release. That is enough to use AI, but it won't tell you why a system works, where it will fail or how to build a better one.</p>
+      <p>This internship is meant to deepen your thinking by taking you to the core of the subject, in three ways:</p>
+      <ul>
+      <li><strong>The philosophy.</strong> Each problem begins with a question people still disagree on, such as what intelligence is, what is worth remembering, or who should decide. You will learn to take a position and defend it.</li>
+      <li><strong>The architecture.</strong> You will look beneath the tools at how these systems are put together, and why they were designed that way.</li>
+      <li><strong>The foundations.</strong> You will work through the core ideas by reading about them and building them yourself. Tools will keep changing, and strong foundations will help you make sense of whatever comes next.</li>
+      </ul>
+      </div>
+      </section>
+
+      <section class="split" id="guidelines">
+      <h2>Guidelines</h2>
+      <div>
+      <p>Please read these before you choose a problem.</p>
+      <ol>
+      <li><strong>Apply only if you want to learn.</strong> This is not an internship where you turn up and collect a certificate. Most of its value is in the five months of work, so apply if that work is what interests you.</li>
+      <li><strong>Expect several kinds of work.</strong> Every project involves reading papers, research, design, coding and writing. You will do all of them, whichever problem you choose.</li>
+      <li><strong>Choose the problem, not just the title.</strong> Each one starts from a question that has no single correct answer. Pick the question you would be happy to think about for five months.</li>
+      <li><strong>You will be guided.</strong> The work is broken into steps, and you will be told what to work on at each stage. The thinking and the building are yours.</li>
+      <li><strong>You will finish with something complete.</strong> By the end, you will have built a full bundle around your problem: learning material, code, design, documentation, a working product and a research paper.</li>
+      </ol>
+      </div>
+      </section>
+
+      <section id="the-ten-problems">
+        <h2>The ten problems</h2>
+        <p>Open a question to see what you’ll build and explore.</p>
+        <details id="problem-1-engineering-intelligence">
+          <summary>
+            <span class="number">01</span>
+            <span><strong>Engineering Intelligence</strong>What separates intelligence from automation? Can intelligence emerge from a collection of simple rules?</span>
+          </summary>
+          <div class="description">
+            <p><strong>The problem.</strong> A thermostat reacts to its surroundings, a chess engine beats grandmasters, and a flock of birds moves as one with no leader. Which of these would you call intelligent, and why? This project looks for a defensible line between a system that carries out rules and one that does something its rules never spelled out.</p>
+            <p><strong>What you will explore.</strong> Rule-based and expert systems, cellular automata, swarm behaviour, and the shift from hand-written rules to learned ones. You will build small systems from simple rules and study what appears when those rules interact.</p>
+            <p><strong>The thinking you will develop.</strong> Turning a vague word like "intelligence" into something you can define, test and argue about, and recognising when complex behaviour has a simple cause.</p>
+            <a href="#problem-1-engineering-intelligence" aria-label="Permalink to Engineering Intelligence">Link to this problem</a>
+          </div>
+        </details>
+        <details id="problem-2-inside-the-transformer">
+          <summary>
+            <span class="number">02</span>
+            <span><strong>Inside the Transformer</strong>How does a system decide what deserves attention and what can be ignored?</span>
+          </summary>
+          <div class="description">
+            <p><strong>The problem.</strong> Read a long sentence and you instinctively know which words matter to each other. A transformer has to calculate this, for every token and at every layer. This project opens up the architecture behind modern language models to see how that calculation works and what it costs.</p>
+            <p><strong>What you will explore.</strong> Tokens and embeddings, queries, keys and values, multi-head attention, positional information, and why attention becomes expensive as the input grows. You will build the core pieces yourself and visualise what they attend to.</p>
+            <p><strong>The thinking you will develop.</strong> Understanding a system from the inside instead of only calling it through a library, and connecting the mathematics on paper to behaviour you can observe.</p>
+            <a href="#problem-2-inside-the-transformer" aria-label="Permalink to Inside the Transformer">Link to this problem</a>
+          </div>
+        </details>
+        <details id="problem-3-the-architecture-of-thinking">
+          <summary>
+            <span class="number">03</span>
+            <span><strong>The Architecture of Thinking</strong>Should intelligence emerge from one powerful system or a collection of specialized systems working together?</span>
+          </summary>
+          <div class="description">
+            <p><strong>The problem.</strong> You can hand every task to one large model, or divide the work among smaller specialists. The single model is simpler to run. The specialists may be cheaper or more accurate, but someone has to route the work, combine the answers and settle disagreements. This project asks when each design is the better one.</p>
+            <p><strong>What you will explore.</strong> Monolithic and modular designs, mixture-of-experts models, ensembles, routing, and multi-agent systems. You will build both kinds of solution for the same task and compare their quality, cost and failures.</p>
+            <p><strong>The thinking you will develop.</strong> Breaking a problem into parts, judging whether the split was worth the coordination it created, and defending an architecture with evidence.</p>
+            <a href="#problem-3-the-architecture-of-thinking" aria-label="Permalink to The Architecture of Thinking">Link to this problem</a>
+          </div>
+        </details>
+        <details id="problem-4-engineering-recommendations">
+          <summary>
+            <span class="number">04</span>
+            <span><strong>Engineering Recommendations</strong>Should a system recommend what we already like or help us discover what we might like?</span>
+          </summary>
+          <div class="description">
+            <p><strong>The problem.</strong> A system that recommends only what you already enjoy is usually safe, and eventually dull. One that keeps surprising you may lose your trust. Every recommender sits somewhere between the two, and its position shapes what people watch, read and buy.</p>
+            <p><strong>What you will explore.</strong> Content-based and collaborative filtering, the cold-start problem, feedback loops, and ways to measure diversity and novelty alongside accuracy. You will build a recommender in which the balance between familiar and new can be adjusted and studied.</p>
+            <p><strong>The thinking you will develop.</strong> Questioning what a metric really rewards, and seeing how a design choice in the system affects the people who use it.</p>
+            <a href="#problem-4-engineering-recommendations" aria-label="Permalink to Engineering Recommendations">Link to this problem</a>
+          </div>
+        </details>
+        <details id="problem-5-memory-context-and-knowledge">
+          <summary>
+            <span class="number">05</span>
+            <span><strong>Memory, Context and Knowledge</strong>What should a system remember, what should it forget, and when should it seek new knowledge?</span>
+          </summary>
+          <div class="description">
+            <p><strong>The problem.</strong> A system that remembers nothing has to start again every time. One that keeps everything becomes slow, costly and cluttered with facts that are no longer true. A useful system must decide what to keep, what to drop, and when its own knowledge is not enough.</p>
+            <p><strong>What you will explore.</strong> Context windows, short-term and long-term memory, embeddings and vector search, retrieval-augmented generation, and strategies for summarising, updating and expiring information. You will build an assistant with a memory that you designed.</p>
+            <p><strong>The thinking you will develop.</strong> Treating information as something with a cost and a lifespan, and designing systems that can tell when they do not know.</p>
+            <a href="#problem-5-memory-context-and-knowledge" aria-label="Permalink to Memory, Context and Knowledge">Link to this problem</a>
+          </div>
+        </details>
+        <details id="problem-6-software-engineering-in-the-ai-era">
+          <summary>
+            <span class="number">06</span>
+            <span><strong>Software Engineering in the AI Era</strong>How do we design systems when the behaviour of their individual components is no longer entirely predictable?</span>
+          </summary>
+          <div class="description">
+            <p><strong>The problem.</strong> Traditional software engineering relies on a simple promise: the same input gives the same output. Put an AI model inside the system and that promise weakens. The answer may vary, or be wrong while sounding confident. The system around it still has to be reliable.</p>
+            <p><strong>What you will explore.</strong> Testing and evaluating non-deterministic components, validation and guardrails, fallbacks, monitoring, and which familiar engineering practices still hold. You will build an application around an AI component and make it dependable.</p>
+            <p><strong>The thinking you will develop.</strong> Designing for failure from the start, and reasoning about reliability as a matter of probability and not only pass or fail.</p>
+            <a href="#problem-6-software-engineering-in-the-ai-era" aria-label="Permalink to Software Engineering in the AI Era">Link to this problem</a>
+          </div>
+        </details>
+        <details id="problem-7-the-architecture-of-ai-agents">
+          <summary>
+            <span class="number">07</span>
+            <span><strong>The Architecture of AI Agents</strong>When should a system follow instructions, make independent decisions or seek assistance?</span>
+          </summary>
+          <div class="description">
+            <p><strong>The problem.</strong> An agent that asks about everything is no help, and one that never asks can do real damage. Between them lies a design problem: how much freedom should an agent have, and how does it recognise the limits of that freedom?</p>
+            <p><strong>What you will explore.</strong> Planning, tool use, the loop of acting and observing, memory, permissions, and how agents recover from mistakes. You will build an agent that completes multi-step tasks and has clear rules for when to act, when to stop and when to ask.</p>
+            <p><strong>The thinking you will develop.</strong> Weighing autonomy against risk, and defining boundaries precisely enough for a machine to follow them.</p>
+            <a href="#problem-7-the-architecture-of-ai-agents" aria-label="Permalink to The Architecture of AI Agents">Link to this problem</a>
+          </div>
+        </details>
+        <details id="problem-8-engineering-decisions-under-uncertainty">
+          <summary>
+            <span class="number">08</span>
+            <span><strong>Engineering Decisions Under Uncertainty</strong>When should a system explore new possibilities, and when should it exploit what it already knows?</span>
+          </summary>
+          <div class="description">
+            <p><strong>The problem.</strong> Do you go back to the restaurant you like or try the new one across the road? Returning is safe, but you may never find something better. Systems that choose treatments to test, advertisements to show or moves to play face the same dilemma, often thousands of times over.</p>
+            <p><strong>What you will explore.</strong> Multi-armed bandits, strategies such as epsilon-greedy, upper confidence bound and Thompson sampling, regret, and the basics of reinforcement learning. You will simulate uncertain environments and compare how different strategies perform in them.</p>
+            <p><strong>The thinking you will develop.</strong> Making sound decisions with incomplete information, and judging a decision by the reasoning behind it and not by its outcome alone.</p>
+            <a href="#problem-8-engineering-decisions-under-uncertainty" aria-label="Permalink to Engineering Decisions Under Uncertainty">Link to this problem</a>
+          </div>
+        </details>
+        <details id="problem-9-designing-human-ai-collaboration">
+          <summary>
+            <span class="number">09</span>
+            <span><strong>Designing Human-AI Collaboration</strong>How should intelligence, responsibility and decision-making be distributed between humans and machines?</span>
+          </summary>
+          <div class="description">
+            <p><strong>The problem.</strong> When a person and an AI system decide together, people can trust the machine too much, or ignore it when it is right. And if the decision turns out badly, who is responsible? This project treats the partnership itself as the thing to be designed.</p>
+            <p><strong>What you will explore.</strong> Human-in-the-loop systems, over-reliance and under-reliance, explanations, ways of communicating confidence, and accountability. You will design and prototype a tool in which a person and an AI share a task, then study how well the sharing works.</p>
+            <p><strong>The thinking you will develop.</strong> Seeing a system from its user's side, and deciding which judgements should stay with a person and why.</p>
+            <a href="#problem-9-designing-human-ai-collaboration" aria-label="Permalink to Designing Human-AI Collaboration">Link to this problem</a>
+          </div>
+        </details>
+        <details id="problem-10-architecting-intelligence-at-scale">
+          <summary>
+            <span class="number">10</span>
+            <span><strong>Architecting Intelligence at Scale</strong>Is a larger and more complex system necessarily more intelligent? When does simplicity become an advantage?</span>
+          </summary>
+          <div class="description">
+            <p><strong>The problem.</strong> Larger models have often performed better, but size brings cost, delay and energy use, and makes a system harder to understand. For many tasks, a small model or a plain algorithm may be enough. This project looks for the point where adding more stops being worth it.</p>
+            <p><strong>What you will explore.</strong> Scaling laws, small models, distillation, quantisation, strong simple baselines, and the cost of running a system at scale. You will compare solutions of different sizes on the same task and map where the gains flatten out.</p>
+            <p><strong>The thinking you will develop.</strong> Asking "compared with what?" before accepting complexity, and making engineering choices that weigh quality against cost.</p>
+            <a href="#problem-10-architecting-intelligence-at-scale" aria-label="Permalink to Architecting Intelligence at Scale">Link to this problem</a>
+          </div>
+        </details>
+      </section>
+      <section class="split" id="how-to-apply">
+      <h2>How to apply</h2>
+      <div>
+      <ol>
+      <li>Read the guidelines and all ten problems.</li>
+      <li>Choose the problem you want to work on.</li>
+      <li>Submit your resume, naming the problem you have chosen, by <strong>30 December 2026</strong>.</li>
+      </ol>
+      <p><a class="button" href="https://www.knitarena.net/internships">Apply for an internship <span aria-hidden="true">↗</span></a></p>
+      <p>Questions? Write to <a href="mailto:eff.knit@gmail.com">eff.knit@gmail.com</a>.</p>
+      </div>
+      </section>
+      <section class="split" id="after-you-apply">
+      <h2>After you apply</h2>
+      <div>
+      <h3>Selection</h3>
+      <ul>
+      <li>We will go through the resumes received for each problem.</li>
+      <li><strong>Only one person will be selected for each problem</strong>, so there are at most ten places.</li>
+      <li>Selection will depend on the number of resumes received and the problems applicants choose.</li>
+      </ul>
+      <h3>Schedule</h3>
+      <ul>
+      <li>You can start in the third or fourth week of January 2027.</li>
+      <li>The internship runs for five months from the day you start.</li>
+      <li>The timeline is the same for everyone, whether or not you are taking it as an 8th semester internship.</li>
+      </ul>
+      <h3>What you will deliver</h3>
+      <p>Your work will come together as one bundle on your problem:</p>
+      <ul>
+      <li><strong>Learning material</strong> that explains the topic to someone new to it</li>
+      <li><strong>Code</strong> for what you build</li>
+      <li><strong>Design</strong> of the system and the decisions behind it</li>
+      <li><strong>Documentation</strong> that lets others understand and use your work</li>
+      <li><strong>A product</strong> that works and can be shown</li>
+      <li><strong>A research paper</strong> on what you studied and found</li>
+      </ul>
+      <h3>About the research paper</h3>
+      <p>Your paper will be published in our own research report. It will not be submitted to an outside journal or conference, and this is not a paid publication.</p>
+      <h3>Stipend</h3>
+      <p><strong>A stipend is not guaranteed, so please do not apply expecting one.</strong> Interns whose work is exceptionally good may receive a small stipend at the end of the internship. The number depends entirely on the quality of the work: it may be one or two interns, it may be five, or it may be none.</p>
+      <h3>Placement</h3>
+      <p>Strong work may go further than the internship, for example into a short course or a new idea worth pursuing. In such cases it could lead to a placement opportunity. This is a possibility and not a promise.</p>
+      </div>
+      </section>
+    </main>
+    <footer class="container">
+      <a href="mailto:eff.knit@gmail.com">eff.knit@gmail.com</a>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+    <script>
+      function openLinkedProblem() {
+        const target = document.getElementById(location.hash.slice(1));
+        if (target?.matches('details')) {
+          target.open = true;
+          target.scrollIntoView();
+        }
+      }
+      window.addEventListener('hashchange', openLinkedProblem);
+      openLinkedProblem();
+    </script>
+  </body>
+</html>

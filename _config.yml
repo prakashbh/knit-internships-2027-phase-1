@@ -3,3 +3,4 @@ description: Ten open problems in intelligent systems
 markdown: kramdown
 exclude:
   - README.md
+  - index.md

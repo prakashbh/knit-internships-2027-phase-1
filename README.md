@@ -15,3 +15,9 @@ A five-month, guided internship built around ten open problems in intelligent sy
 - Start period: third or fourth week of January 2027
 - Application deadline: 30 December 2026
 - Apply at: https://www.knitarena.net/internships
+
+## Local preview
+
+Run `python3 -m http.server 8000 --bind 127.0.0.1` in the repository root and open http://127.0.0.1:8000/. Press Ctrl+C to stop the server.
+
+Edit `index.html` and `assets/css/style.css` directly. No build step is required. GitHub Pages excludes the older Markdown copy via `_config.yml`.
